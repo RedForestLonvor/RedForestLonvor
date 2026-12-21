@@ -1,5 +1,5 @@
 
-@ ShanghaiTech IoB Lab
+@ ShanghaiTech University IoBLab
 - 👋 Hi, I’m @_RedForest
 - 👀 I’m interested in BCI/deepLearning/mathmatics/algorithm
 - 🌱 I’m currently working on Brain-Computer Interface 
